@@ -1,24 +1,24 @@
 
-All processed SMS messages
+* All processed SMS messages  
 (what about messages we ignore?)
      - Need this to provide sms conversation history for all volunteers
 
-All sent SMS messages (feedback / dialogue)
+* All sent SMS messages (feedback / dialogue)  
      - Need this to provide sms conversation history for all volunteers
 
-All Case reports
+* All Case reports  
      - Used to correlate with alerts for providing feedback (cholera alert = give feedback to all relevant volunteers)
      - To provide feedback to volunteers on submitted case reports
 
-CBS Project information
+* CBS Project information  
      - 
 
-Volunteer information
+* Volunteer information  
      - To know how to communicate with volunteers and to connect sms messages and case reports to the correct volunteer
 
-User information
+* User information  
      - To configure and manage the feedback system
 
-FEEDBACK-related
+* FEEDBACK-related  
      - SMS message content (localization?)
      - Automated feedback configuration
