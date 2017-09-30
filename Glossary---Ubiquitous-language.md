@@ -15,6 +15,7 @@ Describes one type of health risk being reported by a red cross volunteer. This 
 A volunteer sends in a case report which contains a health event identifier, along with supplementary data. There are two different variants of a case report. **Single Case Report** reports on one individual case, while an **Aggregate Case Report** reports on a number of people with the same symptoms/situation. 
 
 Single Case Report will include: Health Risk (List), Sex (Male or Female), and Age (Under 5 or Over 5)
+
  [Number] # [Number] # [Number] (two hash - single event #44 )
 
 |Health Risk |Sex | age |
@@ -28,10 +29,11 @@ Health Risk is defined by Health Risk UID in Health Risk database #33
 Sex is defined as Male =1, Female =2
 Age is defined as <5 =1, >5=2
 
-Aggregated Case Report is an expanded Single Case Report that includes Health Risk and intersection of Sex (Male and Female) and Age (Under 5 and Over 5)
-[Number] # [Number] # [Number] # [Number] # [Number] (four hash - aggregate event #46)
+Aggregated Case Report is an expanded Single Case Report that includes Health Risk and intersection of Sex (Male and Female) and Age (Under 5 and Over 5).
 
 An Aggregate Case Report will include the number of individuals along with gender and age bracket(?). Age can be an approximation. Currently the most important age distinction is <5 years vs >5 years. The list of attributes may expand in the future (case in point - Zika might make it relevant to provide information on pregnancy).
+
+[Number] # [Number] # [Number] # [Number] # [Number] (four hash - aggregate event #46)
 
 | Event | Male<5 | Male>5 | Female<5 | Female>5 |
 | ---- | ---- | ---- | ---- | ---- |
