@@ -1,17 +1,17 @@
 This document strives to be the "master vocabulary" for unambiguously describing terminology used by both the Red Cross and the CBS Development team to describe the concepts and terms relevant to the implementation of CBS.
 Modeled on Eric Evans Domain Driven Design - see also [UbiquitousLanguage in Martin Fowlers bliki](https://martinfowler.com/bliki/UbiquitousLanguage.html)  
 
-**CBS Project** (term accepted by Anine)  
+**CBS Project**   
 Ths describes one red cross entry into an area of operations. It has alternativel been described as "a deployment", "an emergency relief effort", "a project". It is one operation by the red cross, limited by geography and time. For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
 * User rights assignment
 * Define / select subset of **Health Events** to monitor/report on
 * ...
 
 
-***Health Risk*** (proposed. "event" has been used by RC personnel)  
+***Health Risk***   
 Describes one type of health risk being reported by a red cross volunteer. This COULD be a disease, but quite often it is a symptom (e.g. diarrhoea). There is also a catch-all "Unusual event" (which was used quite a lot by volunteers in the aftermath of an earthquake). Currently the Red Cross use around 50-60 different types of health risks. This list must be expandable e.g. Zika is fairly recent).  
 
-***Case Report*** (proposed. Used by Anine)  
+***Case Report***   
 A volunteer sends in a case report which contains a health event identifier, along with supplementary data. There are two different variants of a case report. **Single Case Report** reports on one individual case, while an **Aggregate Case Report** reports on a number of people with the same symptoms/situation. 
 
 Single Case Report will include: Health Risk (List), Sex (Male or Female), and Age (Under 5 or Over 5)
