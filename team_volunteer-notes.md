@@ -1,7 +1,7 @@
 Just a scrap sheet for notes for team volunteer. All team members welcome to contribute / update / correct.
 ----
 
-SCOPE:
+***SCOPE***
 1. Volunteer reporting by SMS
 	- Step 1: Support current solution
 		- send correctly formatted message with codes to report on events
@@ -21,17 +21,17 @@ SCOPE:
 
 
 
-***DEPENDENCIES***
-	- Project deployment
-		- Subset of Health events valid for this CBS Project
+***DEPENDENCIES***  
+* Project deployment  
+	- Subset of Health events valid for this CBS Project
 	- SMS gateways
 		- We MAY need to know which gateway to use for which volunteer (or it might be handled by sms gateway component)
 
-	- Volunteer Administration
-		- Forms to register volunteers
-			- phone provider
-			- phone type?
-			- GPS location 
-			- SMS gateway to reach this subscriber
-			- Opt in / opt out of status updates
+* Volunteer Administration  
+	- Forms to register volunteers
+		- phone provider
+		- phone type?
+		- GPS location 
+		- SMS gateway to reach this subscriber
+		- Opt in / opt out of status updates
 
