@@ -37,11 +37,11 @@ Just a scrap sheet for notes for team volunteer. All team members welcome to con
 
 
 ***BASE DATA NEEDED BY THIS CONTEXT***
-1 Receipt and processing of Case Report  
-    - List of valid Health Events for this CBS Project
-    - SMS Message fields and formatting rules for parsing 
-1 Feedback to volunteer
-    - Volunteer information (language preference, sms gateway, feedback preference)
-1 Alert event subscription
-    - generated alerts might provoke feedback to a number of volunteers. How can we identify which volunteers provided data to an alert? Or which volunteers are in the same area as an alert, and should get some feedback based on the alert.
+* Receipt and processing of Case Report  
+		- List of valid Health Events for this CBS Project
+		- SMS Message fields and formatting rules for parsing 
+* Feedback to volunteer  
+		- Volunteer information (language preference, sms gateway, feedback preference)
+* Alert event subscription  
+		- generated alerts might provoke feedback to a number of volunteers. How can we identify which volunteers provided data to an alert? Or which volunteers are in the same area as an alert, and should get some feedback based on the alert.
 
