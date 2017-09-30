@@ -1,8 +1,7 @@
 
 * All processed SMS messages  
-(what about messages we ignore?)
+     - Assumption: We process ALL incoming SMS messages. If we don't understand an SMS, that needs a separate event...
      - Need this to provide sms conversation history for all volunteers
-
 * All sent SMS messages (feedback / dialogue)  
      - Need this to provide sms conversation history for all volunteers
 * All Case reports  
