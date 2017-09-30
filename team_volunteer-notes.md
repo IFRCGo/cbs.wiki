@@ -22,9 +22,10 @@ How to deal with?
 - duplicates
 a) SMS (syncing, Gateway
 either system or people - sending duplicates
+
 b) sending the same SMS twice or more
-type of data
-wrong margin?
+type of data, wrong margin?
+
 -keep all original sms 
 a) registered mobile number
 b) not registered mobile number (as a minimum) 
