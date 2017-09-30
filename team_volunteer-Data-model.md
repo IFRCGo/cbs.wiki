@@ -20,3 +20,5 @@ User information
      - To configure and manage the feedback system
 
 FEEDBACK-related
+     - SMS message content (localization?)
+     - Automated feedback configuration
