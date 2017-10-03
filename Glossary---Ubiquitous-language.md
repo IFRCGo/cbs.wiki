@@ -7,7 +7,13 @@ Acronym: Red Cross Red Crescent. Refers to a non-specified RCRC National Society
 
 **CBS Project**   
 This describes one RCRC entry into an area of CBS operations. It has alternatively been described as "a deployment", "an emergency operation", "a project". It is one operation by the red cross, limited by geography and time. For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
-* User rights assignment
+* User rights assignment:
+  * Data Collector
+  * Data Validator
+  * Data Manager
+  * Data Coordinator
+  * Data Consumer  
+  * System Admin
 * Define / select subset of **Health Risks** to monitor/report on
 * ...
 
