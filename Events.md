@@ -2,7 +2,7 @@
 
 | # | Event Name  | Bound Context | Created by (Github id) | Github Issue ID |
 |---|---|---|---|---|
-| 1 | HealthRiskModified | Admin | woksin | @694 |
+| 1 | HealthRiskModified | Admin | woksin | @#694 |
 | 2 | HealthRiskDeleted | Admin | woksin | #693 |
 | 3 | ProjectInfoAdded | Admin | Velcrow81 | #431 |
 | 4 | ProjectRemoved | Admin | Velcrow81 | #430 |
