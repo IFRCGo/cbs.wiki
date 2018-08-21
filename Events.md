@@ -37,8 +37,6 @@
 
 ### Alerts Bounded Context generated events
 
-AlertRaised Alerts event
-#112 opened on 30 Sep 2017 by torstesu 
 
 | # | Event Name  | Bound Context | Created by (Github id) | Github Issue ID |
 |---|---|---|---|---|
