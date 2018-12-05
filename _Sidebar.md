@@ -1,5 +1,5 @@
 **Contributing**
-* [How to contribute](How-to-contribute.md)
-* [Coding guidelines](coding-guidelines.md)
+* [How to contribute](https://github.com/IFRCGo/cbs/wiki/How-to-contribute)
+* [Coding guidelines](https://github.com/IFRCGo/cbs/wiki/Coding-guidelines)
 * [Architecture](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/index.md)
 * [Code of conduct](CODE_OF_CONDUCT.md)
