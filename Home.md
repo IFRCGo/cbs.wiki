@@ -1,4 +1,4 @@
-Welcome to the cbs wiki!
+# Getting started
 
 
 
