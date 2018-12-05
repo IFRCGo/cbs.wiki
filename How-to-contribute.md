@@ -28,6 +28,7 @@ git clone https://github.com/IFRCGo/cbs.git
   - MongoDB is used for storage, and we recommend installing MongoChef / Studio3T which has cross platform support.
   - Optional: For using this with Azure and CosmosDB, there is a write-up [here](https://docs.microsoft.com/en-us/azure/cosmos-db/mongodb-mongochef)
 - [Docker Community Edition](https://store.docker.com/search?type=edition&offering=community)
+  - If you're running Windows Home edition, Docker Community will not run. In that case we recommend you install [MongoDB Community Server](https://www.mongodb.com/download-center/community) instead, as we only use docker for running MongoDB.
 - Code editor / IDE of your choice: 
   - [VSCode](https://code.visualstudio.com/), a free, open source, cross platform editor.
   - [Visual Studio 2017 and Visual Studio for Mac](https://www.visualstudio.com/vs/community/) Community edition can be used for free in open source development.
