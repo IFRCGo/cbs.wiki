@@ -44,7 +44,7 @@ The communication between the bounded contexts is event-driven. This means that 
 
 *Note: Historically, we have had two bounded contexts called User Management and Volunteer Reporting. We are in the process of merging these into one and renaming the merged bounded context to "Reporting".* 
 
-| Bounded Context | Description | Issue label | Folder name |  
+| Bounded Context | Description | Issue label | Bounded Context Folder |  
 | --- | ---| --- | --- |
 | Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting & Volunteer Reporting | VolunteerReporting |
 | Admin | Administrative features such as managing health risks, projects, feedback messages and much more. | Admin | Admin |
@@ -57,11 +57,45 @@ Each bounded context has its own subfolder in the [Source](https://github.com/IF
 
 Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [VolunteerReporting](https://github.com/IFRCGo/cbs/tree/master/Source/VolunteerReporting) folder under Source. 
 
-For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*. 
+For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*.   
 
-**Step 1:** Run MongoDB in a Docker container
+In all steps below, replace `{Bounded Context Folder}` with the folder of the bounded context you would like to run.
+
+**Step 1: Run MongoDB in a Docker container**
 > docker run -p 27017:27017 mongo
 
+**Step 2: Build and run the .NET Core backend on your local machine**
+
+*(Active path: `cbs\Source\{Bounded Context Folder}`)*
+
+Download nuget dependencies
+> `dotnet restore`
+
+Build
+> `dotnet build`   
+
+*(Active path: `cbs\Source\{Bounded Context Folder}\Web`)*  
+
+Run locally
+> `dotnet run`
+
+Open browser at address http://localhost:5000/swagger to access Swagger.
+
+**Step 3: Building and running the Node.js/Angular.js frontend on your local machine**
+
+*(Active path: `cbs/Source/{Bounded Context Folder}/Web.Angular`)*
+
+Restore dependencies
+> `npm install`
+
+Build and host locally
+> `npm start`
+
+Open http://localhost:4200/ in your browser to access the UI.
+
+**Step 4: (Optional) Populating the database with test data**
+
+To populate the database with test data, go to http://localhost:5000/swagger and use the TestDataGenerator API. This will retrieve test data from the /Web/TestData folder and add it to the database. 
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
