@@ -24,9 +24,9 @@ git clone https://github.com/IFRCGo/cbs.git
 - Angular CLI
   - Install using `npm install -g @angular/cli@latest`)
 - [.NET Core 2.1 SDK and runtime](https://www.microsoft.com/net/download/core)
-- [MongoChef / Studio3T](https://studio3t.com)
-  - MongoDB is used for storage, and we recommend installing MongoChef / Studio3T which has cross platform support.
-  - Optional: For using this with Azure and CosmosDB, there is a write-up [here](https://docs.microsoft.com/en-us/azure/cosmos-db/mongodb-mongochef)
+- [Studio3T for MongoDB](https://studio3t.com)
+  - MongoDB is used for storage, and we recommend installing Studio3T for MongoDB (previously known as MongoChef) which has cross platform support.
+  - Optional, only for informational purposes: For using this with Azure and CosmosDB, there is a write-up [here](https://docs.microsoft.com/en-us/azure/cosmos-db/mongodb-mongochef)
 - [Docker Community Edition](https://store.docker.com/search?type=edition&offering=community)
   - If you're running Windows Home edition, Docker Community will not run. In that case we recommend you install [MongoDB Community Server](https://www.mongodb.com/download-center/community) instead, as we only use docker for running MongoDB.
 - Code editor / IDE of your choice: 
