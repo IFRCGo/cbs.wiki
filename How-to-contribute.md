@@ -36,7 +36,7 @@ git clone https://github.com/IFRCGo/cbs.git
 
 # Understanding the project structure
 
-CBS has been divided into 5 [bounded contexts](../Architecture/bounded_contexts.md) (or projects/modules). Each module is isolated from the others, and the communication between them is event-driven. This means that the module you are working in will process incoming [events](../Architecture/events.md) from other modules and emit events for other modules to process. 
+CBS has been divided into 5 [bounded contexts](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/bounded_contexts.md) (or projects/modules). Each module is isolated from the others, and the communication between them is event-driven. This means that the module you are working in will process incoming [events](../Architecture/events.md) from other modules and emit events for other modules to process. 
 
 ## Source code
 Each module has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. Everything you need to build and run the module can be found within the specified folder for said module.   
