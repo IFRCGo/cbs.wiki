@@ -34,19 +34,40 @@ git clone https://github.com/IFRCGo/cbs.git
   - [VSCode](https://code.visualstudio.com/), a free, open source, cross platform editor.
   - [Visual Studio 2017 and Visual Studio for Mac](https://www.visualstudio.com/vs/community/) Community edition can be used for free in open source development.
 
-# Understanding the project structure
+### Understanding the project structure
 
-CBS has been divided into 5 [bounded contexts](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/bounded_contexts.md) (or projects/modules). Each module is isolated from the others, and the communication between them is event-driven. This means that the module you are working in will process incoming [events](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/events.md) from other modules and emit events for other modules to process. 
+CBS is built using the Domain Driven Design pattern and has been divided into 5 [bounded contexts](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/bounded_contexts.md) (or projects/modules). Each bounded context is completely isolated from the others, with it's own frontend and backend code. This means that when you work in a specific bounded context, you only need to understand the internals of that bounded context and can ignore the others.
 
-## Source code
-Each module has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. Everything you need to build and run the module can be found within the specified folder for said module.   
-For example: Everything you need to build and run the "Volunteer Reporting" module, can be found in the [Volunteer Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/VolunteerReporting) folder under Source. 
+The communication between the bounded contexts is event-driven. This means that the module you are working in will process incoming [events](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/events.md) from other modules and emit events for other modules to process. For new contributors who have yet not worked with event-driven architectures this way of communicating might take some getting used to, but please do not introduce any APIs for communicating between bounded contexts. 
+
+### Overview of bounded contexts
+
+*Note: Historically, we have had two bounded contexts called User Management and Volunteer Reporting. We are in the process of merging these into one and renaming the merged bounded context to "Reporting".* 
+
+| Bounded Context | Description | Issue label | Folder name |  
+| --- | ---| --- | --- |
+| Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting & Volunteer Reporting | VolunteerReporting |
+| Admin | Administrative features such as managing health risks, projects, feedback messages and much more. | Admin | Admin |
+| Alerts | All «health risks» have a set «threshold». If the «threshold» is exceeded, an «alert» will be created to notify the Red Cross and other interested parties. | Alerts | Alerts |
+| Analytics | Transforming data into actionable intelligence with reporting and dashboards. | Analytics | Analytics |
+| Notification Gateway | Notification gateway receiving and sending text messages and emails. | SMS Proxy | Sms |
+
+### Running the code for a bounded context 
+Each bounded context has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. The folder name per bounded context can be found in the table above.
+
+Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [VolunteerReporting](https://github.com/IFRCGo/cbs/tree/master/Source/VolunteerReporting) folder under Source. 
+
+For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*. 
+
+**Step 1:** Run MongoDB in a Docker container
+> docker run -p 27017:27017 mongo
+
 
 ## Backlog
-Each module has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
-For example: The backlog for the "Volunteer Reporting" module can be found on the "Volunteer Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
+Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
+For example: The backlog for the "Volunteer Reporting" bounded context can be found on the "Volunteer Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
 
-Any issue labeled ["good first issue"](https://github.com/IFRCGo/cbs/labels/good%20first%20issue) will also have a label referencing the project/module it belongs to so that you will be able to find the source code for the module as explained above. 
+Any issue labeled ["good first issue"](https://github.com/IFRCGo/cbs/labels/good%20first%20issue) will also have a label referencing the bounded context it belongs to so that you will be able to find the source code for the bounded context as explained above. 
 
 ## Next steps
 1. Find an issue you want to work on. Issues labeled ["good first issues"](https://github.com/IFRCGo/cbs/labels/good%20first%20issue) are issues that should be relatively easy to get started on without too much background information. 
