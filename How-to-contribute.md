@@ -74,7 +74,7 @@ Download nuget dependencies
 Build
 > `dotnet build`   
 
-*(Active path: `cbs\Source\{Bounded Context Folder}\Web`)*  
+*(Active path: `cbs\Source\{Bounded Context Folder}\Core`)*  
 
 Run locally
 > `dotnet run`
