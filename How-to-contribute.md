@@ -83,7 +83,7 @@ Open browser at address http://localhost:5000/swagger to access Swagger.
 
 **Step 3: Building and running the Node.js/Angular.js frontend on your local machine**
 
-*(Active path: `cbs/Source/{Bounded Context Folder}/Web.Angular`)*
+*(Active path: `cbs/Source/{Bounded Context Folder}/Web`)*
 
 Restore dependencies
 > `npm install`
