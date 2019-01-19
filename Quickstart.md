@@ -1,5 +1,4 @@
 It is possible to download, build and run the entire CBS system under Docker. This can be done on Windows, Mac and Linux.
-In order to work, make sure you have installed the required dependencies
 
 Note: Windows Home edition will not run docker. It is still possible to run [MongoDB Community Server](https://www.mongodb.com/download-center/community) as well as the frontends and backends outside of docker.
 
