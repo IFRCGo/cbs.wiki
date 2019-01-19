@@ -19,13 +19,14 @@ The Red Cross references "project" whenever a new CBS operation is started.  Pro
 ### Roles
 There are lots of people involved with a CBS system
 
-| Role name | Alternative names | Medium for engagement | Major needs | Name referenced in Mock-ups |
+| Role name | Alternative names | Name used in mock-up | Medium for engagement | Major needs | 
 | ---- | ---- | ----| ---- | ---- |
-| Data Collector | Volunteer| Basic feature phone via SMS | Linked to a supervisor (lives in "User Management" project), understand if Supervisor recieved SMS (aka "Feedback messages", lives in "Reporting" project) |  |
-| Supervisor | Data Validator | SMS, Smartphone based-forms (for validation), laptops |<ul><li>Filtering of all SMS to understand which ones require follow-up (logic for notification lives in "Alerts" project </li><li> Actual messages to be sent to a Supervisor lives in "Alerts" project, view of 'why' was a notification message sent-off lives in "Analytics" project (Dashboard), forms to validating an alert live in "Alerts"</li></ul> | |
-| Data Owner | Laptop|  | Hassan |
-| Technical Advisor | Laptop | Laptop | |
-| Global Admin | Laptop || Roxanne|
+| Data Collector | Volunteer| | Basic feature phone via SMS | Linked to a supervisor (lives in "User Management" project), understand if Supervisor recieved SMS (aka "Feedback messages", lives in "Reporting" project) |
+| Supervisor | Data Validator | | SMS, Smartphone based-forms (for validation), laptops |<ul><li>Filtering of all SMS to understand which ones require follow-up (logic for notification lives in "Alerts" project </li><li> Actual messages to be sent to a Supervisor lives in "Alerts" project, view of 'why' was a notification message sent-off lives in "Analytics" project (Dashboard), forms to validating an alert live in "Alerts"</li></ul> |
+| Data Owner | | Hassan | Laptop|  | 
+| Technical Advisor | |*Guddu*| Laptop | | 
+| Global Admin | | Roxanne | Laptop |<ul><li>Give CBS platform access to a in-country CBS Data Owner (lives in "Admin"project </li><li> Support cross CBS project quality assurance by global records of all Health Risk names/numbers, Case definitions, Thresholds, Feedback messages (SMS sent to volunteers when sending an SMS), and Notification messages (emails sent to Supervisors when "Alert" is passed)</li></ul>|
+|Data Consumer|Partners|*Chris*|Laptop|<ul><li>Access to operationally relevant information (*access* lives in ?????, *information* lives in "Analytics" project</li></ul>|
 
 For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
 * User rights assignment:
