@@ -109,3 +109,5 @@ Any issue labeled ["good first issue"](https://github.com/IFRCGo/cbs/labels/good
 1. Create a [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging), make changes and test them. All commits must be related to an [issue](./issues.md) by adding a #{number of issue} to the comment.
 1. Synchronize your fork. Keep your fork synchronized with the CBS repository to avoid conflicts, as described [here](https://help.github.com/articles/syncing-a-fork/).
 1. Create a pull request. Once your changes are ready, create a [pull request](https://help.github.com/articles/creating-a-pull-request/) and reference the issues you have worked on.
+
+.
