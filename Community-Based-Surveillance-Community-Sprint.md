@@ -15,7 +15,7 @@ There are three main groups in this community:
 ### Structure
 There are two main parts of the cycle - the software and the community volunteers in local branches/ National Societies. The software teams are organized into 5 teams: alerts, notification gateway, reporting, analytics and administration. They have 34 different channels on slack for the sub-parts. 
 
-### Who
+### Roles
 Some of these roles exist. Some are needed. This list needs definitions and roles. As well, descriptions on how to get involved.
 
 * Core Team 
