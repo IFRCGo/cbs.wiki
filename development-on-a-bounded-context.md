@@ -8,6 +8,17 @@
 - how it plugs into the proxy (and url)
 - how it talks to the backend
 
+React build/run instructions from 2019.01.19:
+
+(This at least applies for Alerts so I write it here for everyone).
+To get the frontend running there a few steps now unfortunately:
+NB. This needs to be done in a terminal that supports "cp" (Git Bash does so for Windows)
+- Go to Source/Navigation/Web.Commons do "npm install"
+- Go to Source/Navigation/Web.Nodejs do "npm install"
+- Go to Source/..bounded context../Web do "npm install"
+- If you get an error saying that it can find a file or directory in a foldername with the word .staging in it delete the whole package.json-lock file in Source/..bounded context../Web and rerun "npm install" in the same place
+- run "npm start"
+
 ## <a name="backend">Backend</a>
 - running it
 - developing on it
