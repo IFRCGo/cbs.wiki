@@ -3,20 +3,20 @@ Modeled on Eric Evans Domain Driven Design - see also [Ubiquitous Language in Ma
 
 
 
-***RCRC***
+### RCRC
 Red Cross and Red Crescent (RCRC). Refers to a non-country specific National Society (NS, e.g. Norwegian Red Cross) or multiple National Societies. 
 * Rule:  There is one National Society per country (Red Cross fundamental priniciple of "Unity", implying hard boundaries between NSs) and these National Societies are independent and equal to one another (Red Cross fundamental principle of "Universaility", implies we also ask permission before accessing information, starting programs, etc. within another country/NS).
 * Reference: Mandawi Red Cross is a fictional Red Cross / Red Crescent National Society used for demo, teaching, testing purposes.
 * Alternative terms: "National Society", "NS", "Red Cross", "Red Crescent", "RC"
 
 
-***CBS Project*** 
+### CBS Project
 The Red Cross references "project" whenever a new CBS operation is started.  Projects are defined by the configuration of  "Health Risk", geographic location, time duration, and people (care a lot about "Supervisors" and "Data Collectors").  SEE LINK
 * Current state (19 January 2019):  There is no reference to "project" in other bounded context as there is only one project per country/NS.
 * Alternative terms: CBS program, CBS deployment, emergency operation
 
 
-***Roles***
+### Roles
 There are lots of people involved with a CBS system
 
 | Role name | Alternative names | Medium for engagement | Major needs | Name referenced in Mock-ups |
@@ -39,13 +39,13 @@ For the CBS solution, there must be support for creating a new CBS project and c
 * ...
 
 
-***Health Risk***   
+### Health Risk
 Describes the one or more diseases being reported by a Red Cross volunteer (also called "Data Collector"). There is also a catch-all Health Risk called "Unusual event", which allows Data Collectors to report things in addition to the pre-set list (e.g. the Mandawi Red Crescent is reporting "Acute Watery Diarrhea (AWD)", "Measles", and "Unusual Events" (odd/concerning events that are not AWD or Measles). 
 * Rule: Currently the Red Cross has 29 different Health Risks (CBS Health Risk - https://docs.google.com/spreadsheets/d/1bfbfaTr6jx3ia7tOEZxDMDk-qrWAfS9vCoH2N-TG9zM/edit#gid=1036114658). 
   * This list is determined (including additions and deletions) at the Global level (by "Global admin").  At the local level (e.g. Mandawi Red Cross Data Owner) s/he can select what Health Risk their volunteers ("Data Collectors") will report against.  They can localized specific information related to a Health Risk (e.g. "Case definition", "Threshold (Number of Cases, Amount of Time, and/or geographic distance)", "Symptoms", and "Feedback messages"), but can not create new Health Risk.
   * 
 
-***Case Report***   
+### <a name="casereport">Case Report</a>
 A volunteer sends in a case report which contains a health event identifier, along with supplementary data. There are two different variants of a case report. **Single Case Report** reports on one individual case, while an **Aggregate Case Report** reports on a number of people with the same symptoms/situation. 
 
 Single Case Report will include: Health Risk (List), Sex (Male or Female), and Age (Under 5 or Over 5)

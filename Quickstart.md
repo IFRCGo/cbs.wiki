@@ -77,6 +77,8 @@ You can see the docker containers by running
 `docker ps`
 
 ## Shutting down cbs
+The docker containers will run until they are stopped.
+
 
 Windows:
 
@@ -86,3 +88,22 @@ Linux/Mac:
 
 `all-down.sh`
 
+---
+
+
+## Exploring CBS
+- Try "sending" an SMS using the [Case Report](https://github.com/IFRCGo/cbs/wiki/Glossary---Ubiquitous-language#casereport) format by going to http://localhost:8080/notifications/
+
+- This SMS should then appear on the Case Reports page at http://localhost:8080/reporting/case-report/list/all
+
+
+---
+
+## Next steps
+- Learn more about CBS on the [project website](https://cbsrc.org/)
+- [Set up your development environment]
+- Learn more about [UI development]
+- Learn more about [Backend development]
+- Learn more about the [Bounded contexts] in the system
+- Dive into the [doLittle architectural framework] in use
+- Look at the open [github issues](https://github.com/IFRCGo/cbs/issues)
