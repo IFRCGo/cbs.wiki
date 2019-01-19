@@ -5,39 +5,30 @@ Modeled on Eric Evans Domain Driven Design - see also [Ubiquitous Language in Ma
 
 ### RCRC
 Red Cross and Red Crescent (RCRC). Refers to a non-country specific National Society (NS, e.g. Norwegian Red Cross) or multiple National Societies. 
-* Rule:  There is one National Society per country (Red Cross fundamental priniciple of "Unity", implying hard boundaries between NSs) and these National Societies are independent and equal to one another (Red Cross fundamental principle of "Universaility", implies we also ask permission before accessing information, starting programs, etc. within another country/NS).
-* Reference: Mandawi Red Cross is a fictional Red Cross / Red Crescent National Society used for demo, teaching, testing purposes.
-* Alternative terms: "National Society", "NS", "Red Cross", "Red Crescent", "RC"
+* **Rule**:  There is one National Society per country (Red Cross fundamental priniciple of "Unity", implying hard boundaries between NSs) and these National Societies are independent and equal to one another (Red Cross fundamental principle of "Universaility", implies we also ask permission before accessing information, starting programs, etc. within another country/NS).
+* **Reference**: Mandawi Red Cross is a fictional Red Cross / Red Crescent National Society used for demo, teaching, testing purposes.
+* **Alternative terms**: "National Society", "NS", "Red Cross", "Red Crescent", "RC"
 
 
 ### CBS Project
-The Red Cross references "project" whenever a new CBS operation is started.  Projects are defined by the configuration of  "Health Risk", geographic location, time duration, and people (care a lot about "Supervisors" and "Data Collectors").  SEE LINK
+The Red Cross references "project" whenever a new CBS operation is started.  Projects are defined by the configuration of  "Health Risk", geographic location, time duration, and people (care a lot about "Supervisors" and "Data Collectors").
 * Current state (19 January 2019):  There is no reference to "project" in other bounded context as there is only one project per country/NS.
-* Alternative terms: CBS program, CBS deployment, emergency operation
+* **Alternative terms**: CBS program, CBS deployment, emergency operation
 
 
 ### Roles
-There are lots of people involved with a CBS system
+Types of persons involved with the CBS tool...
 
-| Role name | Alternative names | Name used in mock-up | Medium for engagement | Major needs | 
+| Role name | Alternative names | Name used in UI mock-up | Medium for engagement | Major needs | 
 | ---- | ---- | ----| ---- | ---- |
-| Data Collector | Volunteer| | Basic feature phone via SMS | Linked to a supervisor (lives in "User Management" project), understand if Supervisor recieved SMS (aka "Feedback messages", lives in "Reporting" project) |
-| Supervisor | Data Validator | | SMS, Smartphone based-forms (for validation), laptops |<ul><li>Filtering of all SMS to understand which ones require follow-up (logic for notification lives in "Alerts" project </li><li> Actual messages to be sent to a Supervisor lives in "Alerts" project, view of 'why' was a notification message sent-off lives in "Analytics" project (Dashboard), forms to validating an alert live in "Alerts"</li></ul> |
+| Data Collector | Volunteer| | Basic feature phone via SMS | <ul><li> Connected to a supervisor who will follow-up on SMS reports (lives in "User Management" project) </li><li> Understand if Supervisor recieved SMS, otherwise will call Supervisor (aka "Feedback messages", lives in "Reporting" project) </li></ul> |
+| Supervisor | Data Validator | | Email ("Alert" notifications), Smartphone (Smartphone-based forms for validation), and Laptops |<ul><li>Filtering of all SMS to understand which ones require follow-up (1. Logic for notification lives in "Alerts" project, 2. Actual messages to be sent to a Supervisor lives in "Alerts" project, 3. view of 'why' was a notification message sent-off lives in "Analytics" project (Dashboard) </li><li> Supervisor support forms to "validate" that a "Case definition" was appropriate applied, live in "Alerts"</li></ul> |
 | Data Owner | | Hassan | Laptop|  | 
 | Technical Advisor | |*Guddu*| Laptop | | 
-| Global Admin | | Roxanne | Laptop |<ul><li>Give CBS platform access to a in-country CBS Data Owner (lives in "Admin"project </li><li> Support cross CBS project quality assurance by global records of all Health Risk names/numbers, Case definitions, Thresholds, Feedback messages (SMS sent to volunteers when sending an SMS), and Notification messages (emails sent to Supervisors when "Alert" is passed)</li></ul>|
-|Data Consumer|Partners|*Chris*|Laptop|<ul><li>Access to operationally relevant information (*access* lives in ?????, *information* lives in "Analytics" project</li></ul>|
+| Global Admin | | Roxanne | Laptop |<ul><li>Give CBS platform access to a in-country CBS Data Owner (lives in "Admin"project) </li><li> Support cross-CBS project quality assurance by providing global recommendations of all 1. Health Risk names/numbers (lives in "Admin" project), 2. Case definitions (lives in "Admin" project), 3. Thresholds (lives in "Alerts" project), 4. Symptoms, 5. Feedback messages (SMS sent to volunteers when SMS case report recieved, lives in **????** project), and 6. Notification messages (emails sent to Supervisors when "Alert" is passed, lives in **????** project) </li><li> Global overview of CBS implementation (e.g. how many volunteers are supporting CBS? which countries are engaged?) (view/Dashboard lives in "Analytics" project) </li><li> Ability to quickly review the operational status of all projects (*Is the SMS Gateway down?*, lives in **????** project) </li><li> Ability to help debug issues for all other *Roles* (lives in **????** project)</li></ul>|
+|Data Consumer|Partners|*Chris*|Laptop|<ul><li>Access to operationally relevant information (*access* lives in **????** project, *information* lives in "Analytics" project</li></ul>|
 
-For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
-* User rights assignment:
-  * Data Collector
-  * Data Validator
-  * Data Manager
-  * Data Coordinator
-  * Data Consumer  
-  * System Admin
-* Define / select subset of **Health Risks** to monitor/report on
-* ...
+Previous work regarding *Roles*: [Roles in CBS (June 2018)] (https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing)
 
 
 ### Health Risk
