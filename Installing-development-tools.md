@@ -2,26 +2,22 @@
 
 CBS is developed using platform-independent technology, and can be done on Windows, Mac and Linux using freely available software.
 
-# Dependencies
-
-First install the [dependencies](https://github.com/IFRCGo/cbs/wiki/Quickstart#dependencies)
+### First install the [dependencies](https://github.com/IFRCGo/cbs/wiki/Quickstart#dependencies) if you have not already done so.
 
 
-### Prerequisites
+# Development tools
 
-- [Git](https://git-scm.com)
-- [Node.JS](https://nodejs.org/en/)
-  - After installing, update to the newest version of NPM using `npm install npm@latest -g`
-- Typescript
-  - Install using `npm install -g typescript`
-- Angular CLI
-  - Install using `npm install -g @angular/cli@latest`)
-- [.NET Core 2.1 SDK and runtime](https://www.microsoft.com/net/download/core)
-- [Studio3T for MongoDB](https://studio3t.com)
-  - MongoDB is used for storage, and we recommend installing Studio3T for MongoDB (previously known as MongoChef) which has cross platform support.
-  - Optional, only for informational purposes: For using this with Azure and CosmosDB, there is a write-up [here](https://docs.microsoft.com/en-us/azure/cosmos-db/mongodb-mongochef)
-- [Docker Community Edition](https://store.docker.com/search?type=edition&offering=community)
-  - Select either [Docker Desktop (Mac)](https://hub.docker.com/editions/community/docker-ce-desktop-mac) or [Docker Desktop (Windows)](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
+## IDEs
+Windows/Mac
+[Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)
+
+Windows/Mac/Linux [Visual Studio Code](https://code.visualstudio.com/Download)
+
+## Mongo DB
+[Studio3T for MongoDB](https://studio3t.com)
+
+MongoDB is used for storage, and we recommend installing Studio3T for MongoDB (previously known as MongoChef) which has cross platform support.
+
   - **Note:** If you are running Windows Home edition, Docker Desktop (Windows) will not run (see the [system requirements](https://docs.docker.com/docker-for-windows/install/). In that case we recommend you use [MongoDB Community Server](https://www.mongodb.com/download-center/community) instead, as we only use docker for running MongoDB.
 - Code editor / IDE of your choice: 
   - [VSCode](https://code.visualstudio.com/), a free, open source, cross platform editor.

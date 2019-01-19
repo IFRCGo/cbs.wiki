@@ -3,6 +3,9 @@ In order to work, make sure you have installed the required dependencies
 
 Note: Windows Home edition will not run docker. It is still possible to run [MongoDB Community Server](https://www.mongodb.com/download-center/community) as well as the frontends and backends outside of docker.
 
+Note II: It is not always necessary or even recommended to run the entire CBS system. Often a developer will only need to run the single [Bounded Context](https://github.com/IFRCGo/cbs/wiki/understanding-bounded-contexts-in-cbs
+) they are currently working on. Jump to [Development on a Bounded Context](https://github.com/IFRCGo/cbs/wiki/development-on-a-bounded-context)
+
 ## <a name="dependencies">Install dependencies</a>
 
 ### **git**
