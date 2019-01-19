@@ -12,7 +12,7 @@ There are three main groups in this community:
 2. Norwegian Red Cross, business partners, technology companies, IFRC, and other National Societies
 3. Local Community Volunteers
 
-### structure
+### Structure
 There are two main parts of the cycle - the software and the community volunteers in local branches/ National Societies. The software teams are organized into 5 teams: alerts, notification gateway, reporting, analytics and administration. They have 34 different channels on slack for the sub-parts. 
 
 ### Who
@@ -148,7 +148,7 @@ These items need to be prioritized and divided into projects/tasks (small, mediu
 * status updates on github - next steps for technical and supporting members. give project updates/timelines
 * consider models to design your community plan e.g. Public Lab, Ubuntu (Contributor policy)
 
-### large
+### Large
 * governance - self-sustained community
 * CBS's open source license
 * need to learn more about licenses and tie this to strategy
