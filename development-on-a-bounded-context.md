@@ -8,7 +8,7 @@
 - how it plugs into the proxy (and url)
 - how it talks to the backend
 
-React build/run instructions from 2019.01.19:
+### **React build/run instructions from 2019.01.19:**
 
 (This at least applies for Alerts so I write it here for everyone).
 To get the frontend running there a few steps now unfortunately:
