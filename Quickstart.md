@@ -1,5 +1,3 @@
-# Quickstart
-
 It is possible to download, build and run the entire CBS system under Docker. This can be done on Windows, Mac and Linux.
 In order to work, make sure you have installed the required dependencies
 
