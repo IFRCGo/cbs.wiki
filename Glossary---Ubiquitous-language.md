@@ -1,12 +1,33 @@
 This document strives to be the "master vocabulary" for unambiguously describing terminology used by both the Red Cross and the CBS Development team to describe the concepts and terms relevant to the implementation of CBS.
-Modeled on Eric Evans Domain Driven Design - see also [UbiquitousLanguage in Martin Fowlers bliki](https://martinfowler.com/bliki/UbiquitousLanguage.html)  
+Modeled on Eric Evans Domain Driven Design - see also [Ubiquitous Language in Martin Fowlers bliki](https://martinfowler.com/bliki/UbiquitousLanguage.html)  
+
+
 
 ***RCRC***
-Acronym: Red Cross Red Crescent. Refers to a non-specified RCRC National Society or multiple National Societies. 
+Red Cross and Red Crescent (RCRC). Refers to a non-country specific National Society (NS, e.g. Norwegian Red Cross) or multiple National Societies. 
+* Rule:  There is one National Society per country (Red Cross fundamental priniciple of "Unity", implying hard boundaries between NSs) and these National Societies are independent and equal to one another (Red Cross fundamental principle of "Universaility", implies we also ask permission before accessing information, starting programs, etc. within another country/NS).
+* Reference: Mandawi Red Cross is a fictional Red Cross / Red Crescent National Society used for demo, teaching, testing purposes.
+* Alternative terms: "National Society", "NS", "Red Cross", "Red Crescent", "RC"
 
 
-**CBS Project**   
-This describes one RCRC entry into an area of CBS operations. It has alternatively been described as "a deployment", "an emergency operation", "a project". It is one operation by the red cross, limited by geography and time. For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
+***CBS Project*** 
+The Red Cross references "project" whenever a new CBS operation is started.  Projects are defined by the configuration of  "Health Risk", geographic location, time duration, and people (care a lot about "Supervisors" and "Data Collectors").  SEE LINK
+* Current state (19 January 2019):  There is no reference to "project" in other bounded context as there is only one project per country/NS.
+* Alternative terms: CBS program, CBS deployment, emergency operation
+
+
+***Roles***
+There are lots of people involved with a CBS system
+
+| Role name | Alternative names | Medium for engagement | Major needs | Name referenced in Mock-ups |
+| ---- | ---- | ----| ---- | ---- |
+| Data Collector | Volunteer| Basic feature phone via SMS | Linked to a supervisor (lives in "User Management" project), understand if Supervisor recieved SMS (aka "Feedback messages", lives in "Reporting" project) |  |
+| Supervisor | Data Validator | SMS, Smartphone based-forms (for validation), laptops |<ul><li>Filtering of all SMS to understand which ones require follow-up (logic for notification lives in "Alerts" project </li><li> Actual messages to be sent to a Supervisor lives in "Alerts" project, view of 'why' was a notification message sent-off lives in "Analytics" project (Dashboard), forms to validating an alert live in "Alerts"</li></ul> | |
+| Data Owner | Laptop|  | Hassan |
+| Technical Advisor | Laptop | Laptop | |
+| Global Admin | Laptop || Roxanne|
+
+For the CBS solution, there must be support for creating a new CBS project and configure it with relevant information, which includes but is not limited to:  
 * User rights assignment:
   * Data Collector
   * Data Validator
@@ -19,7 +40,10 @@ This describes one RCRC entry into an area of CBS operations. It has alternative
 
 
 ***Health Risk***   
-Describes one type of health risk being reported by a red cross volunteer. This COULD be a disease, but quite often it is a symptom (e.g. diarrhoea). There is also a catch-all "Unusual event" (which was used quite a lot by volunteers in the aftermath of an earthquake). Currently the Red Cross use around 50-60 different types of health risks. This list must be expandable e.g. Zika is fairly recent).  
+Describes the one or more diseases being reported by a Red Cross volunteer (also called "Data Collector"). There is also a catch-all Health Risk called "Unusual event", which allows Data Collectors to report things in addition to the pre-set list (e.g. the Mandawi Red Crescent is reporting "Acute Watery Diarrhea (AWD)", "Measles", and "Unusual Events" (odd/concerning events that are not AWD or Measles). 
+* Rule: Currently the Red Cross has 29 different Health Risks (CBS Health Risk - https://docs.google.com/spreadsheets/d/1bfbfaTr6jx3ia7tOEZxDMDk-qrWAfS9vCoH2N-TG9zM/edit#gid=1036114658). 
+  * This list is determined (including additions and deletions) at the Global level (by "Global admin").  At the local level (e.g. Mandawi Red Cross Data Owner) s/he can select what Health Risk their volunteers ("Data Collectors") will report against.  They can localized specific information related to a Health Risk (e.g. "Case definition", "Threshold (Number of Cases, Amount of Time, and/or geographic distance)", "Symptoms", and "Feedback messages"), but can not create new Health Risk.
+  * 
 
 ***Case Report***   
 A volunteer sends in a case report which contains a health event identifier, along with supplementary data. There are two different variants of a case report. **Single Case Report** reports on one individual case, while an **Aggregate Case Report** reports on a number of people with the same symptoms/situation. 
