@@ -1,57 +1,68 @@
 It is possible to download, build and run the entire CBS system under Docker. This can be done on Windows, Mac and Linux.
 In order to work, make sure you have installed the required dependencies
 
-## Install dependencies
+Note: Windows Home edition will not run docker. It is still possible to run [MongoDB Community Server](https://www.mongodb.com/download-center/community) as well as the frontends and backends outside of docker.
 
+## <a name="dependencies">Install dependencies</a>
 
-
-### git
-windows:
+### **git**
+Windows:
 https://git-scm.com/downloads
 
 linux (ubuntu):
 `sudo apt install git`
 
-mac: 
-?
+Mac (OSX 10.9 and above): 
+`git --version`  (and follow the prompts)
 
-### nodejs
-windows: 
+
+### **nodejs**
+Windows/Mac: 
 https://nodejs.org/
 
-linux:
-
+linux 
 `sudo apt install nodejs`
 
-mac: 
-?
-
-### npm
-windows/linux/mac(?):
+### **npm**
 
 `npm install npm@latest -g`
 
-### docker
-windows:
-https://www.docker.com/get-started
+
+### **Typescript**
+`npm install -g typescript`
+
+### **Angular**
+
+`npm install -g @angular/cli@latest`
+
+### **docker**
+Windows:
+https://hub.docker.com/editions/community/docker-ce-desktop-windows
 
 linux (ubuntu):
+
 `sudo apt install docker.io`
+
 `sudo apt install docker-compose`
 
+Mac: 
+
+https://hub.docker.com/editions/community/docker-ce-desktop-mac
 
 
-### .net core 2.2 SDK
+### **.net core 2.2 SDK**
 https://dotnet.microsoft.com/download/dotnet-core/2.2
 
+---
 
 ## Clone the CBS repository
 
 `git clone https://github.com/IFRCGo/cbs`
 
+---
 
 ## Run docker compose
-From the `cbs/Deploy/Compose/` folder, run:
+To start up the CBS app with all frontends, backends and MongoDB, all running as docker containers, from the `cbs/Deploy/Compose/` folder, run:
 
 Windows:
 
@@ -80,13 +91,9 @@ You can see the docker containers by running
 The docker containers will run until they are stopped.
 
 
-Windows:
+Windows: `all-down.cmd`
 
-`all-down.cmd`
-
-Linux/Mac:
-
-`all-down.sh`
+Linux/Mac: `all-down.sh`
 
 ---
 
