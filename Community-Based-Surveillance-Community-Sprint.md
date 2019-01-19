@@ -101,6 +101,7 @@ We discussed the open principles: transparency, inclusivity, adaptability, colla
 * "open" is not enough, add growth and others
 * too much hierarchy to invite partners
 * needs to assess time needed on tickets
+* wants more notice for events, schedule 3 months ahead
 
 ## Risks
 * convert - tasks to open source methodology
@@ -157,3 +158,5 @@ These items need to be prioritized and divided into projects/tasks (small, mediu
 * need to learn more about licenses and tie this to strategy
 * partnership strategy/ budget for cbs
 * roles within IFRC and Red Cross
+
+We also created a list of how to talk about data for the community volunteers with other national societies. They need to have feedback loops. This may go into the [Data Playbook Beta Project](https://www.preparecenter.org/toolkit/data-playbook)
