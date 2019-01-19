@@ -4,7 +4,10 @@ Oslo Norway
 The CBS Community is one year old. The following is a co-created community analysis to support the next steps. The methodology follows open principles and community management best practices. Edits welcome. 
 
 ## Methodology
-[Open Community resources](https://docs.google.com/document/d/1Lq1ZO4DhxUXv0-CiFxz0Yv8mmryD-fw0yAZZwR7U1V8/edit), [open organization principles](https://opensource.com/open-organization/resources/open-org-definition), [community maturity model](http://www.communityroundtable.com/research/community-maturity-model/) and [network-centric resources](https://www.fabriders.net/network-centric-resources-lifecycle/)).
+* [Open Community resources](https://docs.google.com/document/d/1Lq1ZO4DhxUXv0-CiFxz0Yv8mmryD-fw0yAZZwR7U1V8/edit)
+* [open organization principles](https://opensource.com/open-organization/resources/open-org-definition)
+* [community maturity model](http://www.communityroundtable.com/research/community-maturity-model/) 
+* [network-centric resources](https://www.fabriders.net/network-centric-resources-lifecycle/)).
 
 ## Who is the community?
 There are three main groups in this community:
