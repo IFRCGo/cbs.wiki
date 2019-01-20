@@ -107,14 +107,15 @@ git pull && ./all-build.sh && ./all-up.sh
 
 ## Exploring CBS
 - Try "sending" an SMS using the [Case Report](https://github.com/IFRCGo/cbs/wiki/Glossary---Ubiquitous-language#casereport) format by going to http://localhost:8080/notifications/
-
-- This SMS should then appear on the Case Reports page at http://localhost:8080/reporting/case-report/list/all
+- This Message should then appear on the Case Reports page at http://localhost:8080/reporting/case-report/list/all
+- Try adding a DataCollector at http://localhost::8080/datacollectors/datacollectors/ 
 
 
 ---
 
 ## Next steps
 - Learn more about CBS on the [project website](https://cbsrc.org/)
+- Learn the terminology by reading about the [CBS Ubiquitous language](https://github.com/IFRCGo/cbs/wiki/Glossary---Ubiquitous-language#casereport)
 - [Set up your development environment]
 - Learn more about [UI development]
 - Learn more about [Backend development]
