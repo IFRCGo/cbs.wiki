@@ -95,8 +95,13 @@ The docker containers will run until they are stopped.
 
 Windows: `all-down.cmd`
 
-Linux/Mac: `all-down.sh`
+Mac/Linux: `all-down.sh`
 
+Shortcut to pull latest code, build and deploy (Mac/Linux)
+
+```
+git pull && ./all-build.sh && ./all-up.sh
+```
 ---
 
 
