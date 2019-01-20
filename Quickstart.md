@@ -106,7 +106,9 @@ git pull && ./all-build.sh && ./all-up.sh
 
 
 ## Exploring CBS
-- Try "sending" an SMS using the [Case Report](https://github.com/IFRCGo/cbs/wiki/Glossary---Ubiquitous-language#casereport) format by going to http://localhost:8080/notifications/
+- Try "sending" an SMS using the [Case Report](https://github.com/IFRCGo/cbs/wiki/Glossary:-Ubiquitous-language#casereport) format by going to http://localhost:8080/notifications/
+
+
 - This Message should then appear on the Case Reports page at http://localhost:8080/reporting/case-report/list/all
 - Try adding a DataCollector at http://localhost::8080/datacollectors/datacollectors/ 
 
