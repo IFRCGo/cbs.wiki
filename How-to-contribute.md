@@ -95,7 +95,10 @@ Open http://localhost:4200/ in your browser to access the UI.
 
 **Step 4: (Optional) Populating the database with test data**
 
-To populate the database with test data, go to http://localhost:5000/swagger and use the TestDataGenerator API. This will retrieve test data from the /Web/TestData folder and add it to the database. 
+The following bounded contexts have support for populating the database with test data to get you going. Each links to the documentation for how to do this: 
+- [Admin](https://github.com/IFRCGo/cbs/tree/master/Source/Admin#populating-the-database-with-test-data)
+- [Analytics](https://github.com/IFRCGo/cbs/tree/master/Source/Analytics#populating-the-database-with-test-data)
+- [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting#populating-the-database-with-test-data)
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
