@@ -8,3 +8,19 @@ When trying to run the frontend you get the message
 **Solution:** Update your version of node to version 8 or newer.
 
 **Ref:** https://github.com/parcel-bundler/parcel/issues/2533 
+
+## Can't run npm install
+Npm install doesn't work. If you are on Windows some bounded contexts demands that you run npm install in a console that supports cp. 
+
+**Solution:** Switch to ie. Git Bash and try to run the command again
+
+## This experimental syntax requires enabling the parser plugin
+`[parcel:dev ] ×  C:\....\Source\Alerts\Web\node_modules\@dolittle\queries\dist\esmodule\Query.js:10:16: This experimental syntax requires enabling the parser plugin: 'classProperties' (10:16)`
+
+**Solution:**
+There is an issue in Dolittle. Until doLittle has fixed an issue be aware that all references in frontend to their queries and commands needs to be fixed manually. This affects the files in Web/Features
+
+When they generate proxies, in the top of their files they import @dolittle/commands and @dolittle/queries depending on the domain model. To fix it change them to @dolittle/commands/dist/commonjs and @dolittle/queries/dist/commonjs. Afterwards you will probably have to restart your frontend with "npm start". (edited)
+
+
+
