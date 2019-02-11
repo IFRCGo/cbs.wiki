@@ -92,7 +92,9 @@ Restore dependencies
 Build and host locally
 > `npm start`
 
-Open http://localhost:4200/ in your browser to access the UI.
+Open http://localhost:portnumber/ in your browser to access the UI. (see console for correct port number)
+
+If you experience any issues it might be worth your while to check out https://github.com/IFRCGo/cbs/wiki/Known-local-error-messages-with-solutions
 
 **Step 4: (Optional) Populating the database with test data**
 
