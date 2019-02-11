@@ -19,6 +19,7 @@ git clone https://github.com/IFRCGo/cbs.git
 - [Git](https://git-scm.com)
 - [Node.JS](https://nodejs.org/en/)
   - After installing, update to the newest version of NPM using `npm install npm@latest -g`
+  - At least v8 is required
 - Typescript
   - Install using `npm install -g typescript`
 - Angular CLI
