@@ -10,9 +10,13 @@ Follow the steps below in order to clone, build and run the project.
 
 ### Getting the sources
 
-```
-git clone https://github.com/IFRCGo/cbs.git
-```
+For windows computers, the command below must be run as administrator in command-line:
+
+```git config --system core.longpaths true```
+
+Then run the following command to get the resources:
+
+```git clone https://github.com/IFRCGo/cbs.git```
 
 ### Prerequisites
 
