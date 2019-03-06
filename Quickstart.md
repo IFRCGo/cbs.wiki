@@ -10,6 +10,8 @@ Note II: It is not always necessary or even recommended to run the entire CBS sy
 ### **git**
 Windows:
 https://git-scm.com/downloads
+On windows you will also need to enable long file names by running the following command as an administrator:
+`git config --system core.longpaths true`
 
 linux (ubuntu):
 `sudo apt install git`
