@@ -1,7 +1,7 @@
 # This is a non-extensive list of issues that more people have encountered when running the solution locally
 Please add your error messages to this list, if you think they are common.
 
-## 
+## Unresolved common-react-ui dependency
 When trying to run the frontend you get the message: 
 `index.js:6:26: Cannot resolve dependency '@ifrc-cbs/common-react-ui'`
 
