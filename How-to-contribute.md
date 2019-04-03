@@ -51,7 +51,7 @@ The communication between the bounded contexts is event-driven. This means that 
 
 | Bounded Context | Description | Issue label | Bounded Context Folder |  
 | --- | ---| --- | --- |
-| Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting | VolunteerReporting |
+| Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting | Reporting |
 | Admin | Administrative features such as managing health risks, projects, feedback messages and much more. | Admin | Admin |
 | Alerts | All «health risks» have a set «threshold». If the «threshold» is exceeded, an «alert» will be created to notify the Red Cross and other interested parties. | Alerts | Alerts |
 | Analytics | Transforming data into actionable intelligence with reporting and dashboards. | Analytics | Analytics |
