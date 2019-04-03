@@ -71,24 +71,15 @@ https://dotnet.microsoft.com/download/dotnet-core/2.2
 ## Run docker compose
 To start up the CBS app with all frontends, backends and MongoDB, all running as docker containers, from the `cbs/Deploy/Compose/` folder, run:
 
-Windows:
+`docker-compose build`
 
-`all-build.cmd`
+`docker-compose up`
 
-`all-up.cmd` 
+Note: docker-compose up will build if build has not yet been done. The build can take 10 minutes or more. 
 
-Linux/Mac:
+Note II: If you make changes to code, you need to re-run build followed by up for the code to be reflected in the runtime environment.
 
-`./all-build.sh`
-
-`./all-up.sh`
-
-
-Note: all-up will build if build has not yet been done. The build can take 10 minutes or more. 
-
-Note II: If you make changes to code, you need to re-run all-build followed by all-up  for the code to be reflected in the runtime environment.
-
-The solution should now be available at http://localhost:8080
+The solution should now be available at http://localhost:8080/admin/
 
 You can see the docker containers by running 
 
@@ -97,16 +88,8 @@ You can see the docker containers by running
 ## Shutting down cbs
 The docker containers will run until they are stopped.
 
+`docker-compose down`
 
-Windows: `all-down.cmd`
-
-Mac/Linux: `all-down.sh`
-
-Shortcut to pull latest code, build and deploy (Mac/Linux)
-
-```
-git pull && ./all-build.sh && ./all-up.sh
-```
 ---
 
 
