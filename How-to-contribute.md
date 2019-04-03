@@ -51,7 +51,7 @@ The communication between the bounded contexts is event-driven. This means that 
 
 | Bounded Context | Description | Issue label | Bounded Context Folder |  
 | --- | ---| --- | --- |
-| Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting & Volunteer Reporting | VolunteerReporting |
+| Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting | VolunteerReporting |
 | Admin | Administrative features such as managing health risks, projects, feedback messages and much more. | Admin | Admin |
 | Alerts | All «health risks» have a set «threshold». If the «threshold» is exceeded, an «alert» will be created to notify the Red Cross and other interested parties. | Alerts | Alerts |
 | Analytics | Transforming data into actionable intelligence with reporting and dashboards. | Analytics | Analytics |
@@ -60,7 +60,7 @@ The communication between the bounded contexts is event-driven. This means that 
 ### Running the code for a bounded context 
 Each bounded context has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. The folder name per bounded context can be found in the table above.
 
-Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [VolunteerReporting](https://github.com/IFRCGo/cbs/tree/master/Source/VolunteerReporting) folder under Source. 
+Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting) folder under Source. 
 
 For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*.   
 
@@ -109,7 +109,7 @@ The following bounded contexts have support for populating the database with tes
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
-For example: The backlog for the "Volunteer Reporting" bounded context can be found on the "Volunteer Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
+For example: The backlog for the "Reporting" bounded context can be found on the "Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
 
 Any issue labeled ["good first issue"](https://github.com/IFRCGo/cbs/labels/good%20first%20issue) will also have a label referencing the bounded context it belongs to so that you will be able to find the source code for the bounded context as explained above. 
 
