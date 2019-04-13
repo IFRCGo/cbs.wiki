@@ -14,5 +14,8 @@ Are shared in UXPin and organised per Bounded Context. Navigate the sitemap in e
 
 Feel free to comment directly in UXPin
 
-# Roles / user journeys
-Can be found here: https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing
+# Roles / user journeys / user stories
+[Can be found here](https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing)
+
+# User stories
+All user stories can be found on [Trello](https://trello.com/b/6xbowfgP/user-stories).
