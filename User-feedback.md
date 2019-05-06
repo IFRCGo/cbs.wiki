@@ -10,7 +10,6 @@ one more thought: when we register data collectors, we should also register the 
 
 #3
 
-Today's daily complaint :wink:
 
 A. the column titles "Males ≥ 5" and "Females ≥ 5" are bad because they contain "≥". This is bad because:
 1. People who are not so math-happy might not understand ,, ≥
