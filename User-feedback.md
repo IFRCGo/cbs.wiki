@@ -23,8 +23,6 @@ Proposal 2:
 
 B. Column names shouldn't have any spaces in them. They should be replaced with underscores instead
 
-C. The file names of the excel export are not very friendly to automatic sorting on my computer. It would be better if it had: YYMMDD in front of it. e.g. "190502-case-reports-2019-May-02.xlsx"
-
 #4
 
 the front end needs to be ****light*****
