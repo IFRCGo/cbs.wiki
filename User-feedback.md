@@ -25,8 +25,6 @@ B. Column names shouldn't have any spaces in them. They should be replaced with 
 
 C. The file names of the excel export are not very friendly to automatic sorting on my computer. It would be better if it had: YYMMDD in front of it. e.g. "190502-case-reports-2019-May-02.xlsx"
 
-
-
 #4
 
 the front end needs to be ****light*****
@@ -35,14 +33,3 @@ we have *great* internet here in mozambique (literally, the IT guys are doing an
 
 it would be great if there was the option to load a super light analytics page that only contained HTML tables, no images, no frameworks... not sure if that is possible? (
 
-
-#5
-
-other general mozambique thoughts regarding the excel output. We need five more columns:
-- "days old" (i.e. 0 for data received on the day of the export)
-- "date" (i.e. no time)
-- "year-week"
-- "week"
-- "Total"
-
-this will let us create living documents that can directly use the new data, without needing much manipulation. Those 3 columns are the main pain points right now in mozambique.
