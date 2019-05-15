@@ -4,6 +4,18 @@
 * [Understanding the architecture](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/index.md)
 * [Contributor code of conduct](https://github.com/IFRCGo/cbs/blob/master/CODE_OF_CONDUCT.md)
 
+We have split responsibilities between ourselves, so for questions relating to a specific bounded context, here are the people responsible for it. They are reachable on slack.
+### Alerts ###
+Bjørn Fossan Rasmussen
+### Analytics ###
+Karline Klever (karolikl) & Richard White
+### Reporting ###
+Cathinka Walberg & Sindre Alstad Wilting
+### NotificationGateway ###
+Jakob Høgenes
+### UX/UI ###
+Hodo Elmi Aden & Alexander Hoset
+
 # Design / UX
 Are shared in UXPin and organised per Bounded Context. Navigate the sitemap in each Bounded Context for all sketches.
 
@@ -15,5 +27,5 @@ Are shared in UXPin and organised per Bounded Context. Navigate the sitemap in e
 Feel free to comment directly in UXPin
 
 # Roles / user journeys / user stories
-[User journeys and roles](https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing)
-[User stories](https://trello.com/b/6xbowfgP/user-stories).
+[User journeys and roles](https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing)\
+[User stories](https://trello.com/b/6xbowfgP/user-stories)
