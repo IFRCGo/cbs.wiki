@@ -4,7 +4,7 @@
 * [Understanding the architecture](https://github.com/IFRCGo/cbs/blob/master/Documentation/Architecture/index.md)
 * [Contributor code of conduct](https://github.com/IFRCGo/cbs/blob/master/CODE_OF_CONDUCT.md)
 
-We have split responsibilities between ourselves, so for questions relating to a specific bounded context, here are the people responsible for it. They are reachable on slack.
+We have split responsibilities between ourselves, and at the moment this is how we are divided. So for questions relating to a specific bounded context, you can reach out to them on slack.
 ### Alerts ###
 Bjørn Fossan Rasmussen
 ### Analytics ###
