@@ -56,12 +56,8 @@ Possibility to edit data? long discussion about this. To be discussed further, b
 
 #8
 
-Richard White [6:27 PM]
-technical challenge: the SMS eagle is set to the wrong time-zone and no one knows how to change it. one ORP sent a message in at 11pm, but due to the wrong time-zone it got registered as 1am this morning, so now we have no cases for that ORP yesterday, and double the amount of cases for today.
+technical challenge: the SMS eagle is set to the wrong time-zone and no one knows how to change it. one ORP sent a message in at 11pm, but due to the wrong time-zone it got registered as 1am this morning, so now we have no cases for that ORP yesterday, and double the amount of cases for today. According to the excel sheet, it came in at 23:33 last night. according to the website, it came in at 1:33am today. so the timezones are not consistent between the website and excel export. (edited) 
 
-actually, this is quite interesting. according to the excel sheet, it came in at 23:33 last night. according to the website, it came in at 1:33am today. so the timezones are not consistent between the website and excel export. (edited) 
-
-Jakob Høgenes [7:10 PM]
- How it is supposed to work, is that the SMSEagle should be set to UTC, so that the same time gets reported in the system. But as you say, I’m not sure how/if we convert that to the local timezone on the website and for the excel export.
+How it is supposed to work, is that the SMSEagle should be set to UTC, so that the same time gets reported in the system. But as you say, I’m not sure how/if we convert that to the local timezone on the website and for the excel export.
 
 Tine: important that the platform show the correct time the volunteer sent the report.
