@@ -78,7 +78,7 @@ To populate the database with test data, go to http://localhost:5000/swagger and
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
-For example: The backlog for the "Volunteer Reporting" bounded context can be found on the "Volunteer Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
+For example: The backlog for the "Reporting" bounded context can be found on the "Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
 
 Any issue labeled ["good first issue"](https://github.com/IFRCGo/cbs/labels/good%20first%20issue) will also have a label referencing the bounded context it belongs to so that you will be able to find the source code for the bounded context as explained above. 
 
