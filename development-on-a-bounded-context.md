@@ -8,16 +8,12 @@
 - how it plugs into the proxy (and url)
 - how it talks to the backend
 
-### **React build/run instructions from 2019.01.19:**
+* Go to ```Source/{Bounded Context}/Web/``` 
+* Do ```npm install``` 
+* Do ```npm start```
 
-(This at least applies for Alerts so I write it here for everyone).
-To get the frontend running there a few steps now unfortunately:
-NB. This needs to be done in a terminal that supports "cp" (Git Bash does so for Windows)
-- Go to Source/Navigation/Web.Commons do "npm install"
-- Go to Source/Navigation/Web.Nodejs do "npm install"
-- Go to Source/..bounded context../Web do "npm install"
-- If you get an error saying that it can find a file or directory in a foldername with the word .staging in it delete the whole package.json-lock file in Source/..bounded context../Web and rerun "npm install" in the same place
-- run "npm start"
+The **Analytics** bounded context is an exception. For Analytics the frontend project is in the ```Web.Frontend/``` folder while the backend is in the ```Web/``` folder.
+
 
 ## <a name="backend">Backend</a>
 - running it
