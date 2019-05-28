@@ -29,3 +29,6 @@ Feel free to comment directly in UXPin
 # Roles / user journeys / user stories
 [User journeys and roles](https://docs.google.com/presentation/d/12rm0TuggBGGgzkFeEib4Ib88LfYv6YEewhCiunWh2SY/edit?usp=sharing)\
 [User stories](https://trello.com/b/6xbowfgP/user-stories)
+
+# Known errors with solutions
+[Errors & Solutions](https://github.com/IFRCGo/cbs/wiki/Known-local-error-messages-with-solutions)
