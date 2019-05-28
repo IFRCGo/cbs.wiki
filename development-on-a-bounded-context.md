@@ -34,7 +34,7 @@ From old "how to contribute" page:
 ### Running the code for a bounded context 
 Each bounded context has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. The folder name per bounded context can be found in the table above.
 
-Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [VolunteerReporting](https://github.com/IFRCGo/cbs/tree/master/Source/VolunteerReporting) folder under Source. 
+Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting) folder under Source. 
 
 For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*.   
 
