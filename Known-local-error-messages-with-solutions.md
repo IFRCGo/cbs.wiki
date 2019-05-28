@@ -31,5 +31,12 @@ There is an issue in Dolittle. Until doLittle has fixed an issue be aware that a
 
 When they generate proxies, in the top of their files they import @dolittle/commands and @dolittle/queries depending on the domain model. To fix it change them to @dolittle/commands/dist/commonjs and @dolittle/queries/dist/commonjs. Afterwards you will probably have to restart your frontend with "npm start". (edited)
 
+## docker-compose fails with TimeoutException
+When running ```docker-compose up``` the mongoDB instance never starts because it complains about no more storage space on device. This makes all the bounded contexts crash when trying to connect to it.
+
+**Solution:**
+Remove all exited and dangling docker containers to free up space.\
+```docker rm $(docker ps -q -f 'status=exited')```\
+```docker rmi $(docker images -q -f "dangling=true")```\
 
 
