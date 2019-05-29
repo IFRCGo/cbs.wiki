@@ -1,38 +1,9 @@
-
-
-
-## <a name="frontend">Frontend</a>
-- running it
-- developing on it
-- links to UI / React dev guidelines
-- how it plugs into the proxy (and url)
-- how it talks to the backend
-
-* Go to ```Source/{Bounded Context}/Web/``` 
-* Do ```npm install``` 
-* Do ```npm start```
-
-The **Analytics** bounded context is an exception. For Analytics the frontend project is in the ```Web.Frontend/``` folder while the backend is in the ```Web/``` folder.
-
-
-## <a name="backend">Backend</a>
-- running it
-- developing on it
-- links to doLittle and other guidelines
-- mongoDB 
-- how backends are connected / communicate
-
-
----
-From old "how to contribute" page:
-
-
 ### Running the code for a bounded context 
 Each bounded context has its own subfolder in the [Source](https://github.com/IFRCGo/cbs/tree/master/Source) folder, containing a .sln file. The folder name per bounded context can be found in the table above.
 
 Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting) folder under Source. 
 
-For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*.   
+For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*. To run Analytics see [here](https://github.com/IFRCGo/cbs/wiki/Development-on-a-bounded-context#running-analytics)
 
 In all steps below, replace `{Bounded Context Folder}` with the folder of the bounded context you would like to run.
 
@@ -71,6 +42,21 @@ Open http://localhost:4200/ in your browser to access the UI.
 **Step 4: (Optional) Populating the database with test data**
 
 To populate the database with test data, go to http://localhost:5000/swagger and use the TestDataGenerator API. This will retrieve test data from the /Web/TestData folder and add it to the database. 
+
+### Running Analytics
+The analytics bounded context is coded differently than the others. Here the backend project is in the ```Web/``` folder and the frontend in the ```Web.Frontend``` folder. To run it: 
+
+Go to ```Source/Analytics/Web/``` and install all dependencies
+> `dotnet restore`
+
+Run the backend
+> `dotnet run`
+
+Go to ```Source/Analytics/Web.Frontend/``` and install dependencies
+> `npm install`
+
+Run the frontend
+> `npm start`
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
