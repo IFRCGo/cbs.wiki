@@ -58,6 +58,8 @@ Go to ```Source/Analytics/Web.Frontend/``` and install dependencies
 Run the frontend
 > `npm start`
 
+To populate test data go to http://localhost:5000/swagger and run the TestDataGenerator.
+
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
 For example: The backlog for the "Reporting" bounded context can be found on the "Reporting" [project page](https://github.com/IFRCGo/cbs/projects/4). 
