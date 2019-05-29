@@ -47,8 +47,6 @@ The communication between the bounded contexts is event-driven. This means that 
 
 ### Overview of bounded contexts
 
-*Note: Historically, we have had two bounded contexts called User Management and Volunteer Reporting. We are in the process of merging these into one and renaming the merged bounded context to "Reporting".* 
-
 | Bounded Context | Description | Issue label | Bounded Context Folder |  
 | --- | ---| --- | --- |
 | Reporting | Registering "data collectors", parsing and validation of incoming text messages from data collectors. «Data verifiers» and «data owners» can view, search, filter and export «case reports» and provide feedback to the  | Reporting | Reporting |
