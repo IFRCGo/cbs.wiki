@@ -60,7 +60,7 @@ Each bounded context has its own subfolder in the [Source](https://github.com/IF
 
 Everything you need to build and run the bounded context can be found within the specified folder for said bounded context. For example, everything you need to build and run the "Reporting" bounded context, can be found in the [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting) folder under Source. 
 
-For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*.   
+For simplicity, we have also added a generalized guide for running a bounded context below. This step-by-step guide applies to all bounded contexts *except Analytics*. To run Analytics see [here](https://github.com/IFRCGo/cbs/wiki/How-to-contribute#running-analytics) 
 
 In all steps below, replace `{Bounded Context Folder}` with the folder of the bounded context you would like to run.
 
@@ -104,6 +104,23 @@ The following bounded contexts have support for populating the database with tes
 - [Admin](https://github.com/IFRCGo/cbs/tree/master/Source/Admin#populating-the-database-with-test-data)
 - [Analytics](https://github.com/IFRCGo/cbs/tree/master/Source/Analytics#populating-the-database-with-test-data)
 - [Reporting](https://github.com/IFRCGo/cbs/tree/master/Source/Reporting#populating-the-database-with-test-data)
+
+### Running Analytics
+The analytics bounded context is coded differently than the others. Here the backend project is in the ```Web/``` folder and the frontend in the ```Web.Frontend``` folder. To run it: 
+
+Go to ```Source/Analytics/Web/``` and install all dependencies
+> `dotnet restore`
+
+Run the backend
+> `dotnet run`
+
+Go to ```Source/Analytics/Web.Frontend/``` and install dependencies
+> `npm install`
+
+Run the frontend
+> `npm start`
+
+To populate test data go to http://localhost:5000/swagger and run the TestDataGenerator.
 
 ## Backlog
 Each bounded context has its own backlog that can be found on the [GitHub project page](https://github.com/IFRCGo/cbs/projects).  
