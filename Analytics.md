@@ -13,7 +13,7 @@ areas, for multiple health risks. It is much easier (and cleaner!) to
 show 1 week of data, for 1 geographical area, for multiple health risks.
 
 ## Country overview, all health risks
-[image](https://user-images.githubusercontent.com/1155078/58710933-ba598f80-83bd-11e9-9ff5-aa43342f8888.png)
+![image](https://user-images.githubusercontent.com/1155078/58710933-ba598f80-83bd-11e9-9ff5-aa43342f8888.png)
 
 This page is designed to show an overview of the country **right now**.
 
