@@ -39,4 +39,14 @@ Remove all exited and dangling docker containers to free up space.\
 ```docker rm $(docker ps -q -f 'status=exited')```\
 ```docker rmi $(docker images -q -f "dangling=true")```\
 
+## Filenames too long on Windows machines
+Git throws an error saying the filename is too long when one runs git clone. 
 
+**Problem:**
+https://github.com/msysgit/git/pull/110 and 
+https://stackoverflow.com/questions/22575662/filename-too-long-in-git-for-windows
+
+**Solution**:
+Run CMD with adminstrator rights and enter "git config --system core.longpaths true" (w/o "").
+Maybe you also have to enabel long file paths in windows as described here: 
+https://docs.microsoft.com/en-us/windows/win32/fileio/naming-a-file at "Enable Long Paths in Windows 10, Version 1607, and Later".
