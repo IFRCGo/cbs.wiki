@@ -9,7 +9,7 @@ Note II: It is not always necessary or even recommended to run the entire CBS sy
 
 ### **git**
 Windows:
-https://git-scm.com/downloads
+[https://git-scm.com/downloads](https://linkify.me/5jOufo5)
 
 On windows you will also need to enable long file names by running the following command as an administrator:
 
